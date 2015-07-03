@@ -9,15 +9,15 @@ Other (more theoretical) references for a quick introduction are
 
  * Milner, R. 1993. *The polyadic π-calculus: a tutorial.*
    Logic and Algebra of Specification (1993).
-   Available at <http://hdl.handle.net/1842/6050>.
+   [[pdf](http://hdl.handle.net/1842/6050)]
  * Meyer, R. 2008. *On Boundedness in Depth in the π-calculus.*
    IFIP TCS (2008).
-   Available at <http://concurrency.informatik.uni-kl.de/documents/meyer_bounded_depth_2008.pdf>
+   [[pdf](http://concurrency.informatik.uni-kl.de/documents/meyer_bounded_depth_2008.pdf)]
 
 The analysis implemented by James Bound is a variation over the type system described in
 
  * D'Osualdo, E., Ong, L. 2015. *A Type System for proving Depth Boundedness in the π-calculus.*
-   Available at <http://arxiv.org/abs/1502.00944>
+   [[arXiv](http://arxiv.org/abs/1502.00944)]
 
 This module is not intended to define a π-calculus style embedded domain
 specific language but rather to represent, transform, analyse and interpret
